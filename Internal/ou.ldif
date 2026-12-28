@@ -1,0 +1,13 @@
+# Mail
+dn: ou=mail,dc=lks2026,dc=diy
+ou: mail
+objectClass: top
+objectClass: organizationalUnit
+description: Mail OU
+
+# VPN
+dn: ou=vpn,dc=lks2026,dc=diy
+ou: vpn
+objectClass: top
+objectClass: organizationalUnit
+description: VPN OU

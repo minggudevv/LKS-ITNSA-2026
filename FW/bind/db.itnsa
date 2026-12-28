@@ -1,0 +1,17 @@
+$TTl 2d
+@	IN	SOA	ns.lks2026.diy.	root.lks2026.diy.	(01 1h 1h 1h 1h)
+@	IN	NS	ns.lks.diy.
+@	IN	A	172.26.36.4
+@	IN	MX 10	mail.lks2026.diy.
+ns	IN	A	172.26.36.4
+web1	IN	A	192.168.36.2
+web2	IN	A	192.168.36.3
+mail	IN	A	192.168.36.3
+ldap	IN	A	192.168.36.10
+vpn	IN	A	172.26.36.4
+www	IN	CNAME	lks2026.diy.
+
+
+
+
+

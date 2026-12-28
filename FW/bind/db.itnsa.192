@@ -1,0 +1,13 @@
+$TTl 2d
+@	IN	SOA	ns.lks2026.diy.	root.lks2026.diy.	(01 1h 1h 1h 1h)
+@	IN	NS	ns.lks.diy.
+2	IN	PTR	web1.lks2026.diy.
+3	IN	PTR	web2.lks2026.diy.
+3	IN	PTR	mail.lks2026.diy.
+10	IN	PTR	ldap.lks2026.diy.
+
+
+
+
+
+

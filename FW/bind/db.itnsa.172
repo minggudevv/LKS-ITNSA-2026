@@ -1,0 +1,11 @@
+$TTl 2d
+@	IN	SOA	ns.lks2026.diy.	root.lks2026.diy.	(01 1h 1h 1h 1h)
+@	IN	NS	ns.lks.diy.
+4	IN	PTR	ns.lks2026.diy.
+4	IN	PTR	lks2026.diy.
+4	IN	PTR	vpn.lks2026.diy.
+
+
+
+
+

@@ -1,0 +1,18 @@
+//
+// Do any local configuration here
+//
+
+zone "lks2026.diy" {
+	type master;
+	file "/etc/bind/db.itnsa";
+};
+
+zone "36.26.172.in-addr.arpa" {
+	type master;
+	file "/etc/bind/db.itnsa.172";
+};
+
+zone "36.168.192.in-addr.arpa" {
+	type master;
+	file "/etc/bind/db.itnsa.192";
+};
